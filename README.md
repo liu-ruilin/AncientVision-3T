@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Dataset](https://img.shields.io/badge/HuggingFace-Images-yellow)](https://huggingface.co/datasets/Myralala/AncientVision-3T)
+[![Dataset](https://img.shields.io/badge/HuggingFace-Images-yellow)](https://huggingface.co/datasets/Myra8311/AncientVision-3T)
 [![Benchmark](https://img.shields.io/badge/Benchmark-Results-success)](#-leaderboard)
 [![Interpretability](https://img.shields.io/badge/Method-Interpretability-blueviolet)](#-interpretability-ac-tcgn)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -114,7 +114,7 @@ The dataset is distributed across **Hugging Face** (Images) and **GitHub** (Anno
 ### 1. Download Images (Hugging Face)
 The high-resolution images are hosted on Hugging Face to optimize storage.
 
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow)](https://huggingface.co/datasets/Myralala/AncientVision-3T)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow)](https://huggingface.co/datasets/Myra8311/AncientVision-3T)
 
 You can download the images manually or use the `huggingface_hub` library.
 
